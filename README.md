@@ -463,22 +463,6 @@ GET /admin/orders
 
 ---
 
-# 📷 Screenshots
-
-Add screenshots of:
-
-- Home Page
-- Login Page
-- Product Listing
-- Product Details
-- Cart
-- Wishlist
-- Checkout
-- Payment
-- Order Tracking
-- Admin Dashboard
-
----
 
 # 🔒 Security
 
