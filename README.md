@@ -12,7 +12,14 @@
 A modern **Full Stack Grocery E-Commerce Platform** developed using **Spring Boot**, **React.js**, **MySQL**, and **Python**. The application provides secure authentication, online payments, product recommendations, order tracking, and a complete admin dashboard for managing products, users, and orders.
 
 ---
+---
 
+# 📸 Screenshots
+
+### Home Page
+![Home Page](https://res.cloudinary.com/dmk12g32o/image/upload/v1785210886/Screenshot_2026-07-28_092318_v8xqe7.png)
+
+---
 # ✨ Features
 
 ## Customer Features
